@@ -3,7 +3,7 @@ sap.ui.define(["./BaseController", "sap/m/MessageBox"], function (BaseController
 
 	return BaseController.extend("de.philipp.controller.Main", {
 		sayHello: function () {
-			MessageBox.show("Hello World!");
+			MessageBox.show("Moin Junge!");
 		}
 	});
 });
